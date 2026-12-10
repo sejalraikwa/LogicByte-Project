@@ -4,9 +4,9 @@
 
 End-to-end analysis of an online grocery business's order data: cleaning, metric design, and insights, done three times in **Excel, SQL and Python** and cross-checked so all three produce identical results.
 
-![Python](Project01_FreshCart/python Result.png)
-![SQL](Project01_FreshCart/sql Result.png)
-![Excel](Project01_FreshCart/Excel Result.png)
+![Python](image/python_Result.png)
+![SQL](image/sql_Result.png)
+![Excel](image/Excel_Result.png)
 
 ---
 
