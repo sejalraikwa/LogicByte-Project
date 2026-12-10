@@ -4,9 +4,9 @@
 
 End-to-end analysis of an online grocery business's order data: cleaning, metric design, and insights, done three times in **Excel, SQL and Python** and cross-checked so all three produce identical results.
 
-![Python]([https://img.shields.io/badge/Python-pandas%20%7C%20Matplotlib-blue](https://drive.google.com/file/d/12xgkCGMC0nMbmOVzR6WGNvEewdkvKwnI/view?usp=sharing))
-![SQL]([https://img.shields.io/badge/SQL-SQLite%20%7C%20MySQL%208-orange](https://drive.google.com/file/d/1a1IJ9z94Vp-6KfO8PQrEzhNyTAsFiOMX/view?usp=sharing))
-![Excel]([https://img.shields.io/badge/Excel-283%20live%20formulas-green](https://drive.google.com/file/d/1AhSnhUPZZc42QGf1IevXEaeXtpatqqWi/view?usp=sharing))
+![Python](Project01_FreshCart/python Result.png)
+![SQL](Project01_FreshCart/sql Result.png)
+![Excel](Project01_FreshCart/Excel Result.png)
 
 ---
 
